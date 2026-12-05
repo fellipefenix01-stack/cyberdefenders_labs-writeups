@@ -17,5 +17,5 @@ Repositório de investigações e *write-ups* focados na trilha de **Network For
 
 | # | Nome do Lab | Dificuldade | Protocolos / Foco Principal | Ferramentas | Relatório |
 | :---: | :--- | :---: | :--- | :--- | :---: |
-| 01 | *[PsExec Hunt Lab]* | `Easy` | Ex: `HTTP`, `FTP`, `Credenciais em texto claro` | `Wireshark` | [Ler Write-up](./PsExec Hunt Lab.md) |
+| 01 | *[PsExec Hunt Lab]* | `Easy` | Ex: `HTTP`, `FTP`, `Credenciais em texto claro` | `Wireshark` | [Ler Write-up](./PsExec-Hunt-Lab.md) |
 | 02 | *[Nome do 2º Lab]* | `Medium` | Ex: `DNS Tunneling`, `C2`, `Exfiltração` | `Wireshark`, `CyberChef` | [Ler Write-up](./nome-do-lab-02/README.md) |
