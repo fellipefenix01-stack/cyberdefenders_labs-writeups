@@ -1,4 +1,4 @@
- [ Relatório de Análise de Incidente ] PsExec Blue Team Lab - Cyber Defender
+[ Relatório de Análise de Incidente ]  Blue Team Lab - Cyber Defender
 
 De: Fellipe Marques Sales
 
@@ -7,14 +7,13 @@ Análise tecnica realizada apartir da captura de tráfego de rede, que foi inici
 do sistema de deteccao de intrusao (IDS) que alertou sobre uma atividade de movimentacao lateral suspeita via 
 utilitário do sistema administrativo PsExec.
 
-# Como resolver ? 
+# P1. 
 
 Para resolvermos esse laborátorio precisamos utilizar a ferramenta Wireshark para realizar a análise detalhada dos pacotes apartir da disponibilizacao 
 do arquivo pcapng: 
 <img width="1920" height="1039" alt="image" src="https://github.com/user-attachments/assets/211d939b-9142-4843-b212-f075b4b46897" />
 
 
-# P1. 
 Para que possamos identificar o IP da máquina atacante, precisamos analisar a hierarquia de protocolos primeiramente. 
 <img width="1915" height="976" alt="image" src="https://github.com/user-attachments/assets/9dac071d-c95b-4a38-b108-55b18ded4769" />
 Podemos notar a presença clara do protocolo SMB operando sobre a camada TCP, o protocolo SMB é empregado em ambientes corporativos para o compartilhamento de arquivos e acesso a recursos de rede. Filtrando os pacotes SMB podemos identificar o IP do atacante. 
