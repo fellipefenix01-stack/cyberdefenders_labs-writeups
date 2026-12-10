@@ -3,9 +3,9 @@
 De : Fellipe Marques Sales 
 
 Descricao : 
-Esse relatório forense apresenta a investigacao técnica detalhada do compremetimento da rede corporativa pelo malware DanaBot
+Esse relatório forense apresenta a investigação técnica detalhada do comprometimento da rede corporativa pelo malware DanaBot
 a partir de um alerta emitido pelo ( SOC ), iniciou-se o exame aprofudando dos artefatos contidos no arquivo de captura de pacotes (PCAP)
-o objetivo principal dessa analise é mapear as comuniacoes maliciosas e os artefatos de rede para estancar a exfiltracao de dados confidenciais.
+o objetivo principal dessa analise é mapear as comunicações  maliciosas e os artefatos de rede para estancar a exfiltração de dados confidenciais.
 
 # P1.  Qual endereço IP foi usado pelo invasor durante o acesso inicial?
 
@@ -51,10 +51,27 @@ Analisando novamente o arquivo resources.dll no Virus total podemos identificar 
 Resposta : "e758e07113016aca55d9eda2b0ffeebe"
 
 
+# Recomendações e Ações de Remediação 
+1 - Bloqueio imediato de infraestrutura externa
+Configurar firewalls e gatewats de seguranca para bloquear todo tráfego de saida e entrada destinado ao IP atacante
+
+2 - Isolamento ativo comprometido 
+realizar isolamento lógico e físico imediato da maquina atingida 
+
+3 - Erradicação de Artefatos e Persistência
+Inspecionar o host isolado para remover todos os arquivos extraídos via HTTP
+
+4- Fortalecimento e monitoramento contínuo 
+Implementar assinaturas de detecção no Wireshark e nos sistema de detecção de intrusão (IDS/IPS) 
+
+ASS: Fellipe Marques Sales 
 
 
 
 
+
+
+ 
 
  
 
